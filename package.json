@@ -1,0 +1,15 @@
+{
+  "name": "securefeedback-app",
+  "version": "1.0.0",
+  "description": "Aplicación segura de feedback",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mssql": "^10.0.4",
+    "validator": "^13.15.26"
+  }
+}
